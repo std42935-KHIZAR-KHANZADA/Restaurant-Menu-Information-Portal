@@ -1,0 +1,99 @@
+AI PROMPTS DOCUMENTATION
+========================
+Course   : CSP-111 Introduction to Information & Communication Technology
+Lab      : 13 (Open Ended Lab)
+Project  : PageTurner - Online Bookstore Management System
+Category : Product Showcase E-commerce Site
+AI tool  : Claude
+Student  : ____________________   ID: ____________
+
+
+Prompt writing technique used in every prompt below:
+  1. Role      - tell the AI who it should act as
+  2. Context   - explain what the website is and who will read it
+  3. Task      - say exactly what is needed
+  4. Constraints - word limits, tone, simple language
+  5. Format    - say how the answer should be written
+
+
+------------------------------------------------------------
+PROMPT 1 - Business / brand identity
+------------------------------------------------------------
+Prompt:
+"Act as a branding expert. I am making a website for a small online bookstore
+for a university lab project. The visitors are students and book lovers. Give me
+3 short, original business names, a one-line tagline for each, and 3 words that
+describe the brand personality. Show the answer as a numbered list."
+
+Result used on the website:
+  Business name : PageTurner
+  Tagline       : Every page, a new world.
+  Personality   : warm, friendly, trustworthy
+
+
+------------------------------------------------------------
+PROMPT 2 - Section headings and body content
+------------------------------------------------------------
+Prompt:
+"Act as a website copywriter. The website is for PageTurner, an online bookstore
+where the owner can add, edit, delete and search books. Write a hero heading with
+one short supporting sentence, and a short 'About' paragraph (maximum 40 words).
+Use simple, friendly English that a first-year student can read easily."
+
+Result used on the website:
+  Hero heading : Find Your Next Favourite Read
+  Hero text    : Browse famous books from India and around the world, and manage
+                 the whole catalog from one simple page.
+  About heading: About PageTurner
+  About text   : PageTurner is a friendly online bookstore built for book lovers.
+                 Our catalog has bestsellers, classics and local favourites, and
+                 the store owner can keep it up to date in just a few clicks.
+  Other headings: Our Books, Add New Book, Contact Us
+
+
+------------------------------------------------------------
+PROMPT 3 - Product / service descriptions
+------------------------------------------------------------
+Prompt:
+"Act as an e-commerce content writer. PageTurner has three main features:
+a big book collection, a search box, and easy catalog management. Write one
+heading with a matching emoji and one sentence (maximum 18 words) for each
+feature. Keep the tone friendly and do not use difficult words."
+
+Result used on the website:
+  Wide Collection  : Over 25 famous titles, from Wings of Fire and Godan to
+                     Harry Potter and Atomic Habits.
+  Quick Search     : Type a title or an author name and the catalog shows
+                     matching books instantly.
+  Easy Management  : Add new books, edit prices and stock, or remove old titles
+                     without any technical skills.
+
+
+------------------------------------------------------------
+PROMPT 4 - Contact information and details
+------------------------------------------------------------
+Prompt:
+"Create sample contact details for a fictional bookstore called PageTurner:
+a street address, an email on the example domain, a phone number made of
+placeholder digits, and opening hours. Do not use any real person, company or
+phone number. Give each detail on its own line."
+
+Result used on the website:
+  Address : 123 Library Street, Book City
+  Email   : contact@pageturner.example
+  Phone   : +00 123 456 7890
+  Hours   : Monday to Saturday, 10 AM to 8 PM
+
+(All contact details are made-up sample data.)
+
+
+------------------------------------------------------------
+PROMPT 5 - Improving a result (follow-up prompt)
+------------------------------------------------------------
+Prompt:
+"Make the About paragraph shorter and more friendly, and mention that the owner
+can update the catalog easily."
+
+What I learned:
+  A good first prompt gives role, context, limits and format. If the answer is
+  not perfect, a short follow-up prompt can improve it without starting again.
