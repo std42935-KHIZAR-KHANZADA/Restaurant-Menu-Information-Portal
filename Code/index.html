@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saffron Tandoor | Menu and Information</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>/* Internal CSS: page-specific hero */
+.hero{border-bottom:10px double #e9a21b;padding-top:5rem;padding-bottom:5rem}</style>
+</head>
+<body>
+<header>
+  <strong class="brand">Saffron Tandoor</strong>
+  <nav><a href="#about">About</a><a href="#menu">Menu</a><a href="#visit">Visit</a><a href="#contact">Contact</a><a href="#cart">Cart (<span id="count">0</span>)</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>Bread from the clay oven, meat from the coals</h1>
+    <p style="font-size:1.2rem;color:#ffe3a6;">Open every day, 12 noon to 11 pm.</p>
+  </section>
+  <section id="about">
+    <h2>Our kitchen</h2>
+    <p>We are a family restaurant built around one tandoor and one charcoal grill. Dough is kneaded each morning, spices are ground in house, and naan is baked only when you order it.</p>
+  </section>
+  <section id="menu">
+    <h2>Menu</h2>
+    <div class="filters">
+      <button data-filter="all" class="active">All</button><button data-filter="grill">Grill</button><button data-filter="mains">Mains</button><button data-filter="sweet">Sweets and drinks</button>
+    </div>
+    <ul id="dishes">
+      <li data-type="grill"><h3>Chicken tikka</h3><span>Rs 450</span><p>Leg quarter in yoghurt and red chilli.</p></li>
+      <li data-type="grill"><h3>Seekh kebab</h3><span>Rs 600</span><p>Four skewers of minced beef with coriander.</p></li>
+      <li data-type="mains"><h3>Mutton karahi</h3><span>Rs 1,800</span><p>Half kilo cooked with tomato, ginger and black pepper.</p></li>
+      <li data-type="mains"><h3>Daal tadka</h3><span>Rs 350</span><p>Yellow lentils finished with cumin and garlic.</p></li>
+      <li data-type="sweet"><h3>Kheer</h3><span>Rs 250</span><p>Slow-cooked rice pudding with cardamom.</p></li>
+      <li data-type="sweet"><h3>Kahwa</h3><span>Rs 150</span><p>Green tea with cardamom and almonds.</p></li>
+    </ul>
+  </section>
+  <section id="cart">
+    <h2>Your cart</h2>
+    <ul id="items"></ul>
+    <p><strong>Total: Rs <span id="total">0</span></strong></p>
+    <button id="order">Place order</button>
+    <p id="orderStatus" role="status"></p>
+  </section>
+  <section id="visit">
+    <h2>Visit us</h2>
+    <p>12 Example Road, Your City<br>Phone: 0300-0000000<br>Email: hello@saffrontandoor.example</p>
+  </section>
+  <section id="contact">
+    <h2>Send us a message</h2>
+    <form id="form" novalidate>
+      <label>Name<input id="name" autocomplete="name"></label><small></small>
+      <label>Email<input id="email" type="email" autocomplete="email"></label><small></small>
+      <label>Message<textarea id="message" rows="4"></textarea></label><small></small>
+      <button type="submit">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer>&copy; 2026 Saffron Tandoor. A student project.</footer>
+<script src="script.js"></script>
+</body>
+</html>
