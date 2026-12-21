@@ -15,4 +15,4 @@ HTML5, CSS3, JavaScript, Google Fonts, AI-assisted content
 Clone the repository and open `index.html` in a browser.
 
 ## Live demo
-https://YOUR-USERNAME.github.io/saffron-tandoor
+https://std42935-KHIZAR-KHANZADA.github.io/saffron-tandoor
